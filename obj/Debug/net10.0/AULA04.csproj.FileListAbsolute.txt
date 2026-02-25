@@ -1,0 +1,14 @@
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.AssemblyInfoInputs.cache
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.AssemblyInfo.cs
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.csproj.CoreCompileInputs.cache
+C:\Users\LeandroSerraPereirad\Documents\AULA04\bin\Debug\net10.0\AULA04.exe
+C:\Users\LeandroSerraPereirad\Documents\AULA04\bin\Debug\net10.0\AULA04.deps.json
+C:\Users\LeandroSerraPereirad\Documents\AULA04\bin\Debug\net10.0\AULA04.runtimeconfig.json
+C:\Users\LeandroSerraPereirad\Documents\AULA04\bin\Debug\net10.0\AULA04.dll
+C:\Users\LeandroSerraPereirad\Documents\AULA04\bin\Debug\net10.0\AULA04.pdb
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.dll
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\refint\AULA04.dll
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.pdb
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\AULA04.genruntimeconfig.cache
+C:\Users\LeandroSerraPereirad\Documents\AULA04\obj\Debug\net10.0\ref\AULA04.dll
